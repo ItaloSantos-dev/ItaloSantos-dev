@@ -4,7 +4,7 @@
 - 📚 Developer: Java, Spring Boot, PHP, Laravel, Angular, HTML, CSS, TS
 - 👨‍💻 Building projects and gaining experience
       <div>
-          <img src="https://github-readme-activity-graph.vercel.app/graph?username=ItaloSantos-dev&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
+            <img src="https://gitshine.com/graph?username=ItaloSantos-dev&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph" />
       </div> 
 
 
